@@ -73,7 +73,7 @@ op snippets
 ## Sensors, communication, and output
 osc\
 midi\
-spout\
+spout(windows) & syphon(osx)\
 ndi\
 tcp\
 api
