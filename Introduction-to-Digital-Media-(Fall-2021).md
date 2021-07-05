@@ -1,0 +1,57 @@
+Welcome to the Loyola Digital Art 2021 wiki!
+
+# Syllabus
+making art with computers\
+the "how" to do it is already online, we will concentrate on "what" and "why"
+## Programming - coding
+What is it - reverse charades\
+Why do i need it?
+## Programming languages
+Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity)\
+High level languages (python, javascript, java, c#)\
+Low level languages (C++)\
+backing it up and sharing it - github
+## Processing
+pixels and vectors\
+data types ints floats string\
+constants\
+variables\
+transformations\
+inputs (mouse, keyboard, camera, sound)\
+conditional statements\
+booleans\
+if statements\
+loops\
+functions\
+arguments and parameters\
+return types\
+arrays\
+objects
+
+## Unity and c#
+working with unity\
+ide (sublime text, microsoft)\
+objects\
+camera\
+lights\
+models\
+components\
+prefabs\
+textures and materials\
+particles
+
+## Touchdesigner and python
+working with touch\
+op snippets
+
+## Sensors, communication, and output
+osc\
+midi\
+spout\
+ndi\
+tcp\
+api
+
+## Resources
+### Tutorials
+### Inspiration
