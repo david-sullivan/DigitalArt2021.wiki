@@ -71,13 +71,26 @@ working with touch\
 op snippets
 
 ## Sensors, communication, and output
+### Sensors
+RGB Cameras\
+Depth Cameras\
+LIDAR\
+Microphones\
+Proximity Sensors\
+### Communication
 osc\
 midi\
 spout(windows) & syphon(osx)\
 ndi\
 tcp\
-api
+api\
+### Output
+Monitors\
+Projectors\
+LEDs\
+Mobile Devices\
 
 ## Resources
+https://github.com/terkelg/awesome-creative-coding
 ### Tutorials
 ### Inspiration
