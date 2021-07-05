@@ -42,7 +42,17 @@ functions\
 arguments and parameters\
 return types\
 arrays\
-objects
+objects\
+Animation\
+types\
+tweening\
+time\
+Object oriented Programming\
+inheritance\
+polymorphism\
+vectors\
+forces\
+collisions
 
 ## Unity and c#
 working with unity\
