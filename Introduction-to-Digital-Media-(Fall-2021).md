@@ -3,8 +3,8 @@ Welcome to the Loyola Digital Art 2021 wiki!
 # Syllabus
 making art with computers\
 the "how" to do it is already online, we will concentrate on "what" and "why"
-## Programming - coding
-What is it - reverse charades\
+## Playful (impractical) Programming - creative coding
+What is programming? - reverse charades\
 Why do i need it?
 ## Programming languages
 Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity)\
@@ -16,12 +16,28 @@ pixels and vectors\
 data types ints floats string\
 constants\
 variables\
-transformations\
-inputs (mouse, keyboard, camera, sound)\
+expressions\
 conditional statements\
 booleans\
 if statements\
+while\
 loops\
+visual elements\
+shapes\
+images\
+text\
+Inputs\
+mouse\
+functions\
+mouse events\
+keyboard events\
+camera\
+sound\
+transformations\
+translation\
+rotation\
+scale\
+push and pop\
 functions\
 arguments and parameters\
 return types\
