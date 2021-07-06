@@ -117,6 +117,8 @@ Reference Images https://www.3d.sk/site/index/ \
 3d assets https://devassets.com/
 ### Tutorials
 #### Processing
+Daniel Shiffman https://www.youtube.com/user/shiffman \
+Nature of Code https://natureofcode.com/
 #### Unity
 #### Touchdesigner
 https://www.youtube.com/user/raganmd/videos \
