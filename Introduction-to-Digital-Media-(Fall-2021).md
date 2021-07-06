@@ -79,7 +79,15 @@ Scripting
 
 ## Touchdesigner and python
 working with touch\
-op snippets
+Interface and Navigation\
+Palette and op snippets\
+Operator Nodes
+COMP\
+TOP\
+CHOP\
+SOP\
+MAT\
+DAT\
 
 ## Sensors, communication, and output
 ### Sensors
