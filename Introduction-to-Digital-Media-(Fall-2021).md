@@ -110,11 +110,15 @@ LEDs\
 Mobile Devices\
 
 ## Resources
-https://github.com/terkelg/awesome-creative-coding
+https://github.com/terkelg/awesome-creative-coding/ \
+360 HSRI https://hdrihaven.com/hdris/ \
+Textures https://3dtextures.me/ \
+Reference Images https://www.3d.sk/site/index/ \
+3d assets https://devassets.com/
 ### Tutorials
 #### Processing
 #### Unity
 #### Touchdesigner
-https://www.youtube.com/user/raganmd/videos
+https://www.youtube.com/user/raganmd/videos \
 https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1
 ### Inspiration
