@@ -61,7 +61,8 @@ collisions
 
 ## Unity and c#
 working with unity\
-ide (sublime text, microsoft)\
+make sure you don't make changes in play mode!\
+ide (sublime text, microsoft visual code or visual studio)\
 objects\
 camera\
 lights\
@@ -69,7 +70,12 @@ models\
 components\
 prefabs\
 textures and materials\
-particles
+physics - rigidbodies\
+collisions\
+triggers\
+Sound\
+particles\
+Scripting
 
 ## Touchdesigner and python
 working with touch\
