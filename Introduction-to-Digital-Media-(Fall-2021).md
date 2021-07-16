@@ -3,7 +3,7 @@ Welcome to the Loyola Digital Art 2021 wiki!
 # Syllabus
 Making art with computers\
 The "how" to do it is already online, we will concentrate on "what" and "why"\
-Break your projects or problems into small pieces\
+
 ## Playful (impractical) Programming - creative coding
 What is programming? - reverse charades\
 Why do i need it?
@@ -12,17 +12,18 @@ Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity)\
 High level languages (python, javascript, java, c#)\
 Low level languages (C++)\
 backing it up and sharing it - github
+Break your projects or problems into small pieces\
 ## Processing
 grammar (white space, case sensitivity, punctuation, containers like parenthesis)\
 comments\
 writing out to the console\
 pixels and vectors\
-data types ints floats string\
+data types - ints, floats, string\
 constants\
 variables\
 expressions\
-conditional statements\
 booleans\
+conditional statements\
 if statements\
 while\
 loops\
