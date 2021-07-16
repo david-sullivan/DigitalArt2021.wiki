@@ -73,9 +73,11 @@ textures and materials\
 physics - rigidbodies\
 collisions\
 triggers\
+animation\
 Sound\
 particles\
-Scripting
+Scripting\
+inputs (keyboard, mouse, etc)
 
 ## Touchdesigner and python
 working with touch\
@@ -122,5 +124,6 @@ Nature of Code https://natureofcode.com/
 #### Unity
 #### Touchdesigner
 https://www.youtube.com/user/raganmd/videos \
-https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1
+https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1 \
+Maotik 
 ### Inspiration
