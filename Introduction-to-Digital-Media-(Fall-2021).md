@@ -13,7 +13,7 @@ High level languages (python, javascript, java, c#)\
 Low level languages (C++)\
 backing it up and sharing it - github
 Break your projects or problems into small pieces\
-## [https://github.com/david-sullivan/LoyolaDigitalArt2021/wiki/Processing](Processing)
+## [Processing](Processing)
 
 ## Unity and c#
 working with unity\
