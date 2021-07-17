@@ -14,17 +14,7 @@ Break your projects or problems into small pieces\
 
 ## [Unity](https://github.com/david-sullivan/LoyolaDigitalArt2021/wiki/Unity-and-c%23)
 
-## Touchdesigner and python
-working with touch\
-Interface and Navigation\
-Palette and op snippets\
-Operator Nodes
-COMP\
-TOP\
-CHOP\
-SOP\
-MAT\
-DAT\
+## [Touchdesigner and python] (Touchdesigner)
 
 ## Sensors, communication, and output
 ### Sensors
