@@ -1,8 +1,5 @@
-Welcome to the Loyola Digital Art 2021 wiki!
-
-# Syllabus
 Making art with computers\
-The "how" to do it is already online, we will concentrate on "what" and "why"\
+Not just the "how", of which there is already plenty online, but also hopefully the "what" and "why"\
 
 ## Playful (impractical) Programming - creative coding
 What is programming? - reverse charades\
