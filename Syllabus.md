@@ -1,5 +1,6 @@
 Making art with computers\
 Not just the "how", of which there is already plenty online, but also hopefully the "what" and "why"\
+Invest in your mistakes\
 
 ## Playful (impractical) Programming - creative coding
 What is programming? - reverse charades\
