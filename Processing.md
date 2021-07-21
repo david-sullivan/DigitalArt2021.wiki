@@ -1,7 +1,9 @@
 ## Processing
-grammar (white space, case sensitivity, punctuation, containers like parenthesis)\
+grammar (white space, indents, case sensitivity, punctuation, containers like parenthesis)\
+order matters! \
 comments\
 writing out to the console\
+the pixel grid\
 pixels and vectors\
 data types - ints, floats, string\
 constants\
