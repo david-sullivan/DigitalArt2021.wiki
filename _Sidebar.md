@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## [Syllabus](Syllabus)
-## [Proxessing](Processing)
+## [Processing](Processing)
 ## [Unity](Unity)
 ## [Touchdesigner](Touchdesigner)
 ## [Resources](Resources)
