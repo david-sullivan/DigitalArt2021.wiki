@@ -1,4 +1,4 @@
-working with unity\
+working with unity and C#\
 make sure you don't make changes in play mode!\
 ide (sublime text, microsoft visual code or visual studio)\
 objects\
