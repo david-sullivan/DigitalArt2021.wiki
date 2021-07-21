@@ -1,7 +1,7 @@
-## Table of Contents
+# Table of Contents
 
-Syllabus
-Proxessing
-Unity
-Touchdesigner
-Resources
+## Syllabus \
+## Proxessing \
+## Unity \
+## Touchdesigner \
+## Resources \
