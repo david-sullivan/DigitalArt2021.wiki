@@ -1,0 +1,38 @@
+Making art with computers\
+Not just the "how", of which there is already plenty online, but also hopefully the "what" and "why"\
+Invest in your mistakes\
+
+## Playful (impractical) Programming - creative coding
+What is programming? - reverse charades\
+Why do i need it?
+## Programming languages
+Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity)\
+High level languages (python, javascript, java, c#)\
+Low level languages (C++)\
+backing it up and sharing it - github
+Break your projects or problems into small pieces\
+## [Processing](Processing)
+
+## [Unity](https://github.com/david-sullivan/LoyolaDigitalArt2021/wiki/Unity-and-c%23)
+
+## [Touchdesigner and python] (Touchdesigner)
+
+## Sensors, communication, and output
+### Sensors
+RGB Cameras\
+Depth Cameras\
+LIDAR\
+Microphones\
+Proximity Sensors\
+### Communication
+osc\
+midi\
+spout(windows) & syphon(osx)\
+ndi\
+tcp\
+api\
+### Output
+Monitors\
+Projectors\
+LEDs\
+Mobile Devices\
