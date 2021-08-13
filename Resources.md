@@ -12,8 +12,8 @@ Nature of Code https://natureofcode.com/
 # Unity Links
 
 # Touchdesigner Links
-https://www.youtube.com/user/raganmd/videos \
-https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1 \
+Matthew Ragan https://www.youtube.com/user/raganmd/videos \
+Intro to Touchdesigner https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1 \
 
 # Inspiration
-Maotik 
+Maotik http://maotik.com/ 
