@@ -6,9 +6,14 @@ Reference Images https://www.3d.sk/site/index/ \
 3d assets https://devassets.com/
 
 # Processing Links
+Daniel Shiffman https://www.youtube.com/user/shiffman \
+Nature of Code https://natureofcode.com/
 
 # Unity Links
 
 # Touchdesigner Links
+https://www.youtube.com/user/raganmd/videos \
+https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1 \
 
 # Inspiration
+Maotik 
