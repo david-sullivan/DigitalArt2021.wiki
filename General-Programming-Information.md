@@ -1,10 +1,9 @@
-Making art with computers\
-Not just the "how", of which there is already plenty online, but also hopefully the "what" and "why"\
-Invest in your mistakes\
 
+Invest in your mistakes\
+Type out all the code yourself, don't just cut and paste \
 ## Playful (impractical) Programming - creative coding
-What is programming? - reverse charades\
-Why do i need it?
+What is programming?\
+Why do I need it?
 ## Programming languages
 Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity)\
 High level languages (python, javascript, java, c#)\
