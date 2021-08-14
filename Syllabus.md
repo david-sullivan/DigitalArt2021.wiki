@@ -18,7 +18,7 @@ This course will serve as an introduction to the use of computers in fine arts p
             Developments in electronic imaging
             Computer imaging systems: general interface characteristics as well as specific applications
             Moving from concept to output
-            Expanding “Input and Output” definitions: Internal and External manipulation
+            Exploring “Input and Output” possibilities
             Conceptual Issues
             Terminology
 
@@ -26,30 +26,30 @@ This course will serve as an introduction to the use of computers in fine arts p
 (Check assignment web page for details)
 
 ### No. 1: Processing
-In this project, you will create 4 separate compositions by compositing scans, photos, and other images.
-Application: Photoshop CS5
-Goals: Understanding of scanning and basic digital photography, familiarity with Photoshop (including compositing, color, and image manipulation), basic printing.
+In this project, you will program a generative or interactive application.
+Application: Processing
+Goals: Understanding of programming basics and terminology.
 
 ### No: 2: Unity
 For this project, you will create a brand identity and promotion. First you will create a graphic logo that represents your brand identity. Second you will use this logo in the development of a large-scale poster..
-Applications: Photoshop CS5 and Illustrator CS5
-Goals: Visual identity design, understanding vector graphics, familiarity with Illustrator, large-scale printing..
+Applications: Unity
+Goals: The use of Game Engines and programming to create art applications.
 
 ### No: 3: Touchdesigner
 In this project, you will create a short animation with sound based on the text of a fortune cookie.
 Application: Photoshop CS5, Illustrator CS5, After Effects CS5, Audition or Garageband
-Goals: Understanding of time-based media, editing sound, familiarity with After EffectsCS5, investigation into typography.
+Goals: Understanding of visual programming and the creation of media control systems.
 
 ### No. 4: Independent Project
 This project can be a collaboration. Groups will create a short video exploring processes.
-Application: Premiere CS5, After Effects CS5, Audition or garageband
-Goals: Become comfortable with collaborating on a creative project, familiarity with Premiere CS5 and the basics of video editing
+Application: Those we have gone over above, as well as potentially many others.
+Goals: Become comfortable with getting different applications talking with each other.
 
 ## Required Reading:
 No text is required for this course. If there is anything I want you too read, I will provide it. Most technical info can be found online.  If you have any questions, come to me.
 
 ## Supplies:
-You will need some kind of portable storage media (a usb drive.) to backup your work. Loyola also provides OneDrive cloud storage for all students. Use both! It is imperative that you keep all your work backed up ( in multiple locations!). To further help backup (and version) your work, I expect all students to create a [[github.com]] account and backup your work for the class to that account.
+You will need some kind of portable storage media (a usb drive.) to backup your work. Loyola also provides OneDrive cloud storage for all students. Use both! It is imperative that you keep all your work backed up ( in multiple locations!). To further help backup (and version) your work, I expect all students to create a [www.github.com](github.com) account and backup your work for the class to that account.
 
 ## Attendance:
 This class will meet for 2 sessions per week.   The class will run for approx. 2.5 hours.   This will be a time for discussion, presentations, critiques, lecture, etc. as well as project work time.  Due to the technical nature of much of this introductory material, attendance is expected at all classes. Class attendance and participation does not only affect your grade.  You will benefit from the feedback, assistance and interaction with the instructor and your fellow classmates.   It is the student’s responsibility to catch up on any missed material outside of class time.   Three absences are allowed and may be recorded in case of late arrival or leaving class early.   Absences beyond this minimum will result in a reduction in the final grade by one-half a letter grade for each missed class beyond that allowed.
