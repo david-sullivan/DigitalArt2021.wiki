@@ -1,15 +1,16 @@
 # VISA-A374-W01 INTERACTIVE & ELECTRONIC MEDIA I
 Fall 2021
 
-Location: Monroe Hall 151
+Location: Monroe Hall 151\
 Hours: 9:30 – 12 MW
 
-Instructor: David Sullivan
-Office: Monroe Hall 151
-Office Hours: Before or after my classes above, or by appointment
+Instructor: David Sullivan \
+Office: Monroe Hall 151\
+Office Hours: Before or after my classes above, or by appointment\
 david@swampmonster.org
 
-## Prerequisites: A basic understanding of computers and the Macintosh operating system (navigation, opening and saving files, etc.) as well as 2d image making fundamentals.
+## Prerequisites: 
+A basic understanding of computers and the Macintosh operating system (navigation, opening and saving files, etc.) as well as 2d image making fundamentals.
 
 ## Purpose:
 This course will allow those with a basic preparation in art fundamentals to familiarize themselves with the expanding processes and possibilities of computer based imaging.   This opportunity should not only develop important skills in an increasingly computer dependent world, but also allow even greater opportunities for individual expression.
