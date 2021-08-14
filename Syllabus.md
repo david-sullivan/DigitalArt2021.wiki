@@ -68,7 +68,7 @@ There will be a mid-term grade that will be based on my assessment of your work 
 
 Below is a sketch of how I utilize letter grades.
 
-|      Grade      |  Expectations   |
+|      ..Grade..      |  Expectations   |
 | --------------- | --------------- |
 | A+              | Exceeds Expectations in ALL areas. |
 | A Range (90-100%) | Conceptual: Concepts are engaging, thorough and coherent, showing original and creative thinking that moves beyond assignment requirements, Writing: Excellent writing and grammar skills that express ideas clearly and effectively.. Participation: Thoughtful comments on other’s work. Participates fully, taking a leadership role in discussion in class and on blackboard. Brings new ideas to class consistently. Listens to other’s views with respect. Attends class on time and turns in work on time. |
