@@ -57,10 +57,10 @@ This class will meet for 2 sessions per week.   The class will run for approx. 2
 ## Critiques:
 Class critiques are very important and will be held at the beginning of class on the due date of each project. If your assignment is not complete for the critique, your grade for that assignment will be lowered by one full letter for each day it is late. You are required to attend critiques even if your work is not complete. Critiques are not for my benefit. They are your best method to learn about art making – from your fellow art makers. You must be able to articulate your creative decisions and conclusions in regards to your own work, as well as discuss the work of others. Participation and attention is expected. Please be considerate of your classmates and give their work the same attention they give yours. NO SCREEN DEVICE USE OF ANY KIND NOT DIRECTLY RELATED TO THE WORK.
 
-## Work outside of scheduled classes:
+## Work Outside of Scheduled Classes:
 Due to the amount of technical material, and the very process of creating, not all portfolio requirements can be met working only during class hours each week.   Though much pre- and post-production can be done away from the computer, you will need to put in numerous hours on the computers.   Access to the lab will be available during scheduled hours.   I expect you to put in at least as much time out of class as you will in class each week.   You MUST use this equipment to gain facility in making art with it.   That takes time.   Do not expect to achieve this without the hours required.
 
-## Late work Policy:
+## Late Work Policy:
 I will set specific dates for each project presentation.   There will be a critique on these dates.   I will expect a finished product and presentation at this time.    Any assignments not turned in at this time will be marked late., and the grade will be lowered one full letter grade for EACH DAY it is late.. An incomplete presentation will result in a reduced grade on the project even if present in the final portfolio. If a student has any emergencies or difficulties in completing an assignment, it is the student’s responsibility to notify me prior to that day. Under no circumstances will I accept the work if I have not been notified and arrangements made prior to that day.
 
 ## Evaluation:
@@ -68,17 +68,14 @@ There will be a mid-term grade that will be based on my assessment of your work 
 
 Below is a sketch of how I utilize letter grades.
 
-A+                                      Exceeds Expectations in ALL areas. 
-
-A Range (90-100%)           Conceptual: Concepts are engaging, thorough and coherent, showing original and creative thinking that moves beyond assignment requirements, Writing: Excellent writing and grammar skills that express ideas clearly and effectively.. Participation: Thoughtful comments on other’s work. Participates fully, taking a leadership role in discussion in class and on blackboard. Brings new ideas to class consistently. Listens to other’s views with respect. Attends class on time and turns in work on time.
-
-B Range (80-89%).            Conceptual: Complete assignments with some originality; Satisfies aims of the assignment well. Writing: Good writing and grammar skills. Writing is clear and ideas are organized. Participation: Participates fully in discussion. Attends class on time and turns in work on time. Participates on blackboard and engages with others’ ideas.
-
-C Range (70-79%)             Conceptual: Unoriginal or common sense thinking; doing only what is required; Writing: Unclear writing, grammatical errors, lack of thoroughness, does not meet goals of exercise, structural and technical problems. Participation: Inconsistencies in presentation of work and participation, or does not frequently participate. Attends class but minimally engages with others’ work.
-
-D Range (60-69%)             Falls below expectations in most areas. Inconsistencies, sloppiness, inaccuracies, errors, lack of effort.
-
-F (below 60%)                   Fails to meet requirements of Assignment/Not turned in on time
+|      Grade      |  Expectations   |
+| --------------- | --------------- |
+| A+              | Exceeds Expectations in ALL areas. |
+| A Range (90-100%) | Conceptual: Concepts are engaging, thorough and coherent, showing original and creative thinking that moves beyond assignment requirements, Writing: Excellent writing and grammar skills that express ideas clearly and effectively.. Participation: Thoughtful comments on other’s work. Participates fully, taking a leadership role in discussion in class and on blackboard. Brings new ideas to class consistently. Listens to other’s views with respect. Attends class on time and turns in work on time. |
+| B Range (80-89%).| Conceptual: Complete assignments with some originality; Satisfies aims of the assignment well. Writing: Good writing and grammar skills. Writing is clear and ideas are organized. Participation: Participates fully in discussion. Attends class on time and turns in work on time. Participates on blackboard and engages with others’ ideas. |
+| C Range (70-79%) | Conceptual: Unoriginal or common sense thinking; doing only what is required; Writing: Unclear writing, grammatical errors, lack of thoroughness, does not meet goals of exercise, structural and technical problems. Participation: Inconsistencies in presentation of work and participation, or does not frequently participate. Attends class but minimally engages with others’ work.
+| D Range (60-69%) | Falls below expectations in most areas. Inconsistencies, sloppiness, inaccuracies, errors, lack of effort.
+|F (below 60%) | Fails to meet requirements of Assignment/Not turned in on time
 
 ## Canvas:
 I don’t use Canvas for much, but Assignment grades will be posted there. You MUST also check your Loyola email regularly, as this will be the main way for the university and I to get in touch with you outside of class. 
