@@ -13,13 +13,13 @@ david@swampmonster.org
 A basic understanding of computers and the Macintosh operating system (navigation, opening and saving files, etc.) as well as 2d image making fundamentals.
 
 ## Purpose:
-This course will allow those with a basic preparation in art fundamentals to familiarize themselves with the expanding processes and possibilities of computer based imaging.   This opportunity should not only develop important skills in an increasingly computer dependent world, but also allow even greater opportunities for individual expression.
-This course will serve as an introduction to the use of computers in fine arts production.   Emphasis is on both aesthetics and process. The following will be covered, though not necessarily in this order:
-            Developments in electronic imaging
-            Computer imaging systems: general interface characteristics as well as specific applications
-            Moving from concept to output
-            Exploring “Input and Output” possibilities
-            Conceptual Issues
+This course will explore how artists can use programming to help make art with computers that would be hard or impossible to do without it. The emphasis will be on ### creative coding, not a dry rundown of correct programming techniques.  This opportunity should not only develop important skills in an increasingly computer dependent world, but also allow even greater opportunities for individual expression.
+This course will serve as an introduction to the use of computers in fine arts production.   Emphasis is on both aesthetics and process. The following will be covered, though not necessarily in this order:\
+            Developments in electronic imaging\
+            Computer imaging systems: general interface characteristics as well as specific applications\
+            Moving from concept to output\
+            Exploring “Input and Output” possibilities\
+            Conceptual Issues\
             Terminology
 
 ## Projects:
