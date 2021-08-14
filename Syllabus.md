@@ -31,17 +31,17 @@ Application: Processing
 Goals: Understanding of programming basics and terminology.
 
 ### No: 2: Unity
-For this project, you will create a brand identity and promotion. First you will create a graphic logo that represents your brand identity. Second you will use this logo in the development of a large-scale poster..
+For this project, you will use the Unity game engine to create an interactive 2d or 3d scene.
 Applications: Unity
 Goals: The use of Game Engines and programming to create art applications.
 
 ### No: 3: Touchdesigner
-In this project, you will create a short animation with sound based on the text of a fortune cookie.
-Application: Photoshop CS5, Illustrator CS5, After Effects CS5, Audition or Garageband
+In this project, you will create generative visuals that react to various data inputs.
+Application: Touchdesigner
 Goals: Understanding of visual programming and the creation of media control systems.
 
 ### No. 4: Independent Project
-This project can be a collaboration. Groups will create a short video exploring processes.
+This project will allow the student to explore their own ideas, utilizing the applications used in the course, with inputs from various sensor devices and data sources.
 Application: Those we have gone over above, as well as potentially many others.
 Goals: Become comfortable with getting different applications talking with each other.
 
