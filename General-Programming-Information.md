@@ -9,7 +9,7 @@ High level languages (python, javascript, java, c#)\
 Low level languages (C++)\
 Also, there is shader programming (glsl, hlsl) which are special programs which work on the computer graphic card.\
 https://www.shadertoy.com/ \
-##Basic Tips
+## Basic Tips
 Invest in your mistakes\
 Type out all the code yourself, don't just cut and paste \
 If you have an idea of what you are trying to do, Write an outline or flowchart before programming\
