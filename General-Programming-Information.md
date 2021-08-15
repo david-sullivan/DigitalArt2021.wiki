@@ -15,7 +15,7 @@ Back it up and share it - github\
 
 ## [Unity](https://github.com/david-sullivan/LoyolaDigitalArt2021/wiki/Unity-and-c%23)
 
-## [Touchdesigner and python] (Touchdesigner)
+## [Touchdesigner and python](Touchdesigner)
 
 ## Sensors, communication, and output
 Syphon and Spout allow windows and mac software to send image data between programs.\
