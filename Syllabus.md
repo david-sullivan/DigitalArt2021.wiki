@@ -41,7 +41,7 @@ Application: Touchdesigner
 Goals: Understanding of visual programming and the creation of media control systems.
 
 ### No. 4: Independent Project
-This project will allow the student to explore their own ideas, utilizing the applications used in the course, with inputs from various sensor devices and data sources.
+This project will allow the student to explore their own ideas, utilizing the applications used in the course to create an installation, with inputs from various sensor devices and data sources.
 Application: Those we have gone over above, as well as potentially many others.
 Goals: Become comfortable with getting different applications talking with each other.
 
