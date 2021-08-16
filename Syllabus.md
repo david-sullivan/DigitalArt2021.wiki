@@ -41,7 +41,7 @@ Application: Touchdesigner
 Goals: Understanding of visual programming and the creation of media control systems.
 
 ### No. 4: Independent Project
-This project will allow the student to explore their own ideas, utilizing the applications used in the course to create an installation, with inputs from various sensor devices and data sources.
+This project will allow the student to explore their own ideas, utilizing the applications used in the course to create an interactive or generative installation, with inputs from various sensor devices and data sources.
 Application: Those we have gone over above, as well as potentially many others.
 Goals: Become comfortable with getting different applications talking with each other.
 
@@ -83,8 +83,8 @@ I don’t use Canvas for much, but Assignment grades will be posted there. You M
 ## Plagiarism and copyright:
 All work turned in for this class must be yours created for this class alone. Previous assignments or  “joint” assignments, completed for two classes, are not acceptable. Failure to comply with this expectation will result in a failing grade. Any copyrighted material used in your work should be released for your use, fall under fair use, or be open for creative use (such as Creative Commons) AND should be credited properly.
 
-A student with a disability that qualifies for accommodation should contact the Office of Disability Services on the web here or by phone (504) 
+A student with a disability that qualifies for accommodation should contact the Office of Disability Services on the web here or by phone (504) 865-2990
 
 This is a list of numbers that you can use if there is an emergency or crisis situation in the lab or if you need assistance at other times.
-University Police (UP), Campus Police Building, (504) 
-Student Health Services 504
+University Police (UP), Campus Police Building, (504) 865-3434
+Student Health Services 504.865.3326
