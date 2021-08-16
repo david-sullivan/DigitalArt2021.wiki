@@ -1,1 +1,5 @@
-GitHub is used to not only backup your work, but version it. With GitHub you can see the changes made in different versions, and revert to previous versions. GitHub also allows you to create branches, or experiments or sperate versions for different reasons, that can be later rolled into the main branch. This system is ideal for small text files, like we use to write our programs. It is not intended for large files, like images and movies. You can automatically select which files to version using an include file.
+GitHub is used to not only backup your work, but version it. With GitHub you can see the changes made in different versions, and revert to previous versions. GitHub also allows you to create branches, or experiments or sperate versions for different reasons, that can be later rolled into the main branch. This system is ideal for small text files, like we use to write our programs. It is not intended for large files, like images and movies. You can automatically select which files to version using an include file.\
+My suggestions are to :
+use Github Desktop. The command line is only if you reslly need to geek out.\
+Create a gothub repository on github first before starting any programming project.\
+Commit, pull and push for any change worth saving.
