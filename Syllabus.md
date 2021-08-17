@@ -13,36 +13,36 @@ david@swampmonster.org
 A basic understanding of computers and the Macintosh operating system (navigation, opening and saving files, etc.) as well as 2d image making fundamentals.
 
 ## Purpose:
-This course will explore how artists can use programming to help make art with computers that would be hard or impossible to do without it. The emphasis will be on ### creative coding, not a dry rundown of correct programming techniques.  This opportunity should not only develop important skills in an increasingly computer dependent world, but also allow even greater opportunities for individual expression.
+This course will explore how artists can use programming to help make art with computers that would be hard or impossible to do without it. The emphasis will be on **creative coding**, not a dry rundown of correct programming techniques.  This opportunity should not only develop important skills in an increasingly computer dependent world, but also allow even greater opportunities for individual expression.
 This course will serve as an introduction to the use of computers in fine arts production.   Emphasis is on both aesthetics and process. The following will be covered, though not necessarily in this order:\
-            Developments in electronic imaging\
-            Computer imaging systems: general interface characteristics as well as specific applications\
-            Moving from concept to output\
+            Developments in technology\
+            Computer creative coding systems: general interface characteristics as well as specific applications\
+            Moving from concept to production to presentation\
             Exploring “Input and Output” possibilities\
             Conceptual Issues\
             Terminology
 
 ## Projects:
-(Check assignment web page for details)
+(Check assignment web page for details)\
 
-### No. 1: Processing
-In this project, you will program a generative or interactive application.
-Application: Processing
+### No. 1: Sketching in Processing
+In this project, you will program a generative or interactive application.\
+Application: Processing\
 Goals: Understanding of programming basics and terminology.
 
-### No: 2: Unity
-For this project, you will use the Unity game engine to create an interactive 2d or 3d scene.
-Applications: Unity
+### No: 2: Abusing Game Engines: Unity
+For this project, you will use the Unity game engine to create an interactive 2d or 3d scene.\
+Application: Unity\
 Goals: The use of Game Engines and programming to create art applications.
 
-### No: 3: Touchdesigner
-In this project, you will create generative visuals that react to various data inputs.
-Application: Touchdesigner
+### No: 3: Visualizing data with Touchdesigner
+In this project, you will create generative visuals that react to various data inputs.\
+Application: Touchdesigner\
 Goals: Understanding of visual programming and the creation of media control systems.
 
 ### No. 4: Independent Project
-This project will allow the student to explore their own ideas, utilizing the applications used in the course to create an interactive or generative installation, with inputs from various sensor devices and data sources.
-Application: Those we have gone over above, as well as potentially many others.
+This project will allow the student to explore their own ideas, utilizing the applications used in the course to create an interactive or generative installation, with inputs from various sensor devices and data sources.\
+Application: Those we have gone over above, as well as potentially many others.\
 Goals: Become comfortable with getting different applications talking with each other.
 
 ## Required Reading:
