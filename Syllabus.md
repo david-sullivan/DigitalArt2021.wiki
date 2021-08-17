@@ -15,12 +15,12 @@ A basic understanding of computers and the Macintosh operating system (navigatio
 ## Purpose:
 This course will explore how artists can use programming to help make art with computers that would be hard or impossible to do without it. The emphasis will be on **creative coding**, not a dry rundown of correct programming techniques.  This opportunity should not only develop important skills in an increasingly computer dependent world, but also allow even greater opportunities for individual expression.
 This course will serve as an introduction to the use of computers in fine arts production.   Emphasis is on both aesthetics and process. The following will be covered, though not necessarily in this order:\
-            Developments in technology\
-            Computer creative coding systems: general interface characteristics as well as specific applications\
-            Moving from concept to production to presentation\
-            Exploring “Input and Output” possibilities\
-            Conceptual Issues\
-            Terminology
+*             Developments in technology
+*             Computer creative coding systems: general interface characteristics as well as specific applications
+*             Moving from concept to production to presentation
+*             Exploring “Input and Output” possibilities
+*             Conceptual Issues
+*             Terminology
 
 ## Projects:
 (Check assignment web page for details)\
