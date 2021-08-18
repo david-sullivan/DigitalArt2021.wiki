@@ -25,22 +25,22 @@ This course will serve as an introduction to the use of computers in fine arts p
 ## Projects:
 (Check assignment web page for details)\
 
-### No. 1: Sketching in Processing
+### [No. 1: Sketching in Processing](Processing), Due Sept 8
 In this project, you will program a generative or interactive application.\
 Application: Processing\
 Goals: Understanding of programming basics and terminology.
 
-### No: 2: Abusing Game Engines: Unity
+### [No: 2: Abusing Game Engines: Unity](Unity), Due Oct 11
 For this project, you will use the Unity game engine to create an interactive 2d or 3d scene.\
 Application: Unity\
 Goals: The use of Game Engines and programming to create art applications.
 
-### No: 3: Visualizing data with Touchdesigner
+### [No: 3: Visualizing data with Touchdesigner](Touchdesigner), Due Nov 8
 In this project, you will create generative visuals that react to various data inputs.\
 Application: Touchdesigner\
 Goals: Understanding of visual programming and the creation of media control systems.
 
-### No. 4: Independent Project
+### [No. 4: Independent Project](Inputs/Outputs), Due Dec 8
 This project will allow the student to explore their own ideas, utilizing the applications used in the course to create an interactive or generative installation, with inputs from various sensor devices and data sources.\
 Application: Those we have gone over above, as well as potentially many others.\
 Goals: Conceptualizing and producing an interactive installation. Become comfortable with getting different applications talking with each other.
