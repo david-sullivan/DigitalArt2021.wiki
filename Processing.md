@@ -46,3 +46,8 @@ polymorphism\
 vectors\
 forces\
 collisions
+
+## Project:
+Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.\
+## Resources:
+## Inspiration:
