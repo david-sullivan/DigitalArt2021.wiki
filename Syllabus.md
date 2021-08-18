@@ -86,6 +86,6 @@ All work turned in for this class must be yours created for this class alone. Pr
 ### Potentially Helpful Campus Numbers:
 A student with a disability that qualifies for accommodation should contact the Office of Disability Services on the web [here](https://www.loyno.edu/campus-life/student-services/accessible-education) or by phone (504) 865-2990
 
-This is a list of numbers that you can use if there is an emergency or crisis situation in the lab or if you need assistance at other times.
+This is a list of numbers that you can use if there is an emergency or crisis situation in the lab or if you need assistance at other times.\
 **University Police (UP)**, Campus Police Building, (504) 865-3434\
 **Student Health Services** 504.865.3326
