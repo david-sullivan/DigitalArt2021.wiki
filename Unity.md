@@ -19,3 +19,6 @@ inputs (keyboard, mouse, etc)
 
 ### Project: Utopia / Dystopia
 Create a 2d or 3d environment that represents a perfect world or an imperfect world or both. Incorporate some form of user interaction.
+
+## Resources:
+## Inspiration:
