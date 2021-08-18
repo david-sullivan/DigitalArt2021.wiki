@@ -43,7 +43,7 @@ Goals: Understanding of visual programming and the creation of media control sys
 ### No. 4: Independent Project
 This project will allow the student to explore their own ideas, utilizing the applications used in the course to create an interactive or generative installation, with inputs from various sensor devices and data sources.\
 Application: Those we have gone over above, as well as potentially many others.\
-Goals: Become comfortable with getting different applications talking with each other.
+Goals: Conceptualizing and producing an interactive installation. Become comfortable with getting different applications talking with each other.
 
 ## Required Reading:
 No text is required for this course. If there is anything I want you too read, I will provide it. Most technical info can be found online.  If you have any questions, come to me.
