@@ -26,4 +26,25 @@ Create a short proposal that describes the basic functionality of the final prog
 Think about how you want to present your final piece and what will be needed .
 
 ## Resources:
+#### Buying Electronics, Hardware and Components
+
+- [Adafruit](https://www.adafruit.com)
+
+- [Sparkfun](https://www.sparkfun.com)
+
+- [DigiKey](http://www.digikey.com/)
+
+#### Data and API’s
+
+- Temboo - [https://temboo.com](https://temboo.com)
+
+- Twitter - [https://dev.twitter.com](https://dev.twitter.com)
+
+- Data.gov - [http://www.data.gov](http://www.data.gov)
+
+- DataHub - [http://datahub.io](http://datahub.io)
+
+- Zapier - [https://zapier.com/how-it-works/](https://zapier.com/how-it-works/)
+
+- If This Then That - [https://ifttt.com](https://ifttt.com)
 ## Inspiration:
