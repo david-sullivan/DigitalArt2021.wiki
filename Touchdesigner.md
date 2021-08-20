@@ -21,4 +21,46 @@ Touch is good for quick one-off installations. Because of its cost and lack of a
 ## Project:
 Create an interactive installation that responds to real-time data.\
 ## Resources:
+#### TouchDesigner Documentation
+
+- [TouchDesigner Forum](https://www.derivative.ca/Forum/)
+- [TouchDesigner Website](https://www.derivative.ca/)
+- [TouchDesigner 099 Wiki](https://docs.derivative.ca/Main_Page)
+- [Operators](https://docs.derivative.ca/Operator)
+
+#### TouchDesigner Tutorials
+
+- [Matthew Ragan Teaching Resources](https://matthewragan.com/teaching-resources/touchdesigner/)
+- [Yale Workshop Intro](https://matthewragan.com/touchdesigner-workshop-yale-2017/)
+- [AME 3940](https://matthewragan.com/teaching-resources/touchdesigner/ame-394-compositional-and-computational-principles-for-media-arts/)
+
+#### TouchDesigner Example Repos
+
+- [Matthew Ragan Forum Examples](https://github.com/raganmd/td_fb_forum_examples)
+- [nVoid Introduction to TouchDesigner](https://github.com/nVoid/Introduction-to-touchdesigner)
+- [chimanaco practice networks](https://github.com/chimanaco/touchdesigner-practice)
+  - [accompanying instagram feed](https://www.instagram.com/chimanaco/)
+
+#### Programming, Debugging and Testing
+
+- [Python in TD](http://www.derivative.ca/wiki088/index.php?title=Introduction_to_Python_Tutorial#Importing_Modules)
+- [Touchdesigner Example Components](http://www.derivative.ca/Forum/viewforum.php?f=22)
 ## Inspiration:
+- [Creative Applications Network](http://www.creativeapplications.net/)
+
+- [Dezeen](https://www.dezeen.com/)
+#### Studios
+
+- [onformative](https://onformative.com/work)
+- [Jaons Bruges Studio](http://www.jasonbruges.com/art/)
+- [Refik Anadol](http://refikanadol.com/)
+- [SOFTlab](https://softlabnyc.com/)
+- [Patten Studio](http://www.pattenstudio.com/)
+- [Leviathan](http://www.lvthn.com/work/)
+- [Olafur Eliasson Studio](http://olafureliasson.net/)
+- [United Visual Artists](https://uva.co.uk/)
+- [Rafael Lozano Hemmer](http://www.lozano-hemmer.com/)
+- [SoSoLimited](https://www.sosolimited.com/)
+- [ART+COM](https://artcom.de/)
+- [Leo Villareal](http://villareal.net/)
+- [Studio Drift](http://www.studiodrift.com/)
