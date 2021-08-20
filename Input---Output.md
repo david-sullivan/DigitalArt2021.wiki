@@ -34,6 +34,22 @@ Think about how you want to present your final piece and what will be needed .
 
 - [DigiKey](http://www.digikey.com/)
 
+#### Tutorials on Programming Microcontrollers
+
+- [Sparkfun Tutorials](https://learn.sparkfun.com/tutorials) incl. [Intro to Basic Electronics](https://learn.sparkfun.com/resources/3)
+
+- [AdaFruit Learning](https://learn.adafruit.com)
+
+- Fritizing [Getting started](http://fritzing.org/learning/)
+
+- [Getting Started with Arduino](http://arduino.cc/en/Guide/HomePage)
+
+- [Arduino Programming Reference](http://arduino.cc/en/Reference/HomePage)
+
+- [Intro to Arduino PDF](https://cdn.sparkfun.com/assets/3/9/d/9/e/Intro_to_Arduino_-_v30_1.pdf)
+
+- [Arduino Programming Cheat Sheet](https://cdn.sparkfun.com/assets/f/4/9/2/2/Arduino_Cheat_Sheet-11-12-13.pdf)
+
 #### Data and API’s
 
 - Temboo - [https://temboo.com](https://temboo.com)
