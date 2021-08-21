@@ -4,6 +4,10 @@ Just a set of instructions, in a language that can be understood by whatever you
 This has a correlation to conceptual art, such as [Sol Lewitt's wall drawing instructions](https://diaart.org/exhibition/exhibitions-projects/sol-lewitt-exhibition).
 Other examples would be [Alan Kaprow (Happenings)](https://www.thecollector.com/allan-kaprow-art-of-happenings/) or [Yoko Ono (Fluxus)](https://monoskop.org/images/archive/6/64/20190320203953!Ono_Yoko_Grapefruit_A_Book_of_Instructions_and_Drawings_2000.pdf).
 Perhaps, Musical notation could be seen as a form of programming.\
+There are many languages and many ways to say the same or similar things.\
+http://www.complexification.net/gallery/machines/interAggregate/index.php \
+https://artport.whitney.org/commissions/softwarestructures/ \
+
 Why do you, as an artist, need programming?\
 Conception (as a pre-process for painting, for example), Production, Output (3d printing), Presentation (web, app)
 
