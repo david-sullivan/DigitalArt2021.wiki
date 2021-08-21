@@ -18,10 +18,10 @@
 [Paketa's Intro to Touchdesigner](https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1)
 
 # Inspiration
-[Maotik](http://maotik.com/) - Touchdesigner artist
-[Rafael Lorenzo-hemmer](https://lozano-hemmer.com/)
-[Zach Lieberman](http://zach.li/) - open frameworks
-[James Patterson](https://presstube.com/hello/)
-[teamlab](https://www.teamlab.art/)
-[Theo Watson](https://theowatson.com/)
+[Maotik](http://maotik.com/) - Touchdesigner artist\
+[Rafael Lorenzo-hemmer](https://lozano-hemmer.com/)\
+[Zach Lieberman](http://zach.li/) - open frameworks\
+[James Patterson](https://presstube.com/hello/) - Javascript\
+[teamlab](https://www.teamlab.art/) - Unity, Touchdesigner, OF\
+[Theo Watson](https://theowatson.com/) - open frameworks
 
