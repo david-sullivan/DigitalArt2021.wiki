@@ -1,19 +1,19 @@
 # General Links
-https://github.com/terkelg/awesome-creative-coding/ \
-360 HSRI https://hdrihaven.com/hdris/ \
-Textures https://3dtextures.me/ \
-Reference Images https://www.3d.sk/site/index/ \
-3d assets https://devassets.com/
+[Massive list of Creative Coding links](https://github.com/terkelg/awesome-creative-coding/) \
+[360 HSRI](https://hdrihaven.com/hdris/) \
+[Textures](https://3dtextures.me/) \
+[Reference Images](https://www.3d.sk/site/index/) \
+[3d assets](https://devassets.com/)
 
 # Processing Links
-Daniel Shiffman https://www.youtube.com/user/shiffman \
-Nature of Code https://natureofcode.com/
+[Daniel Shiffman](https://www.youtube.com/user/shiffman)\
+[Nature of Code](https://natureofcode.com/)
 
 # Unity Links
 
 # Touchdesigner Links
-Matthew Ragan https://www.youtube.com/user/raganmd/videos \
-Intro to Touchdesigner https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1 \
+[Matthew Ragan](https://www.youtube.com/user/raganmd/videos) \
+[Paketa's Intro to Touchdesigner](https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1)
 
 # Inspiration
-Maotik http://maotik.com/ 
+[Maotik](http://maotik.com/)
