@@ -12,24 +12,25 @@ variables\
 expressions\
 Booleans - True/False\
 conditional statements\
-* if statements\
-* while\
-* loops\
+* if statements
+* while
+* loops
 visual elements\
-* shapes\
-* images\
-* text\
-Color\
+* shapes (circles, rectangles, lines, etc)
+* images (still and moving)
+* text
+Color - RGB, HSB, Alpha (opacity)\
 Inputs\
-* mouse events\
-* keyboard events\
-* camera\
-* sound\
-transformations\
+* mouse events
+* keyboard events
+* camera
+* Microphone\
+Sound\
+Transformations\
 * translation\
 * rotation\
 * scale\
-push and pop\
+push and pop in Matrix Transformations\
 functions\
 * arguments and parameters\
 * return types\
