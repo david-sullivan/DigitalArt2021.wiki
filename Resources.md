@@ -19,3 +19,9 @@
 
 # Inspiration
 [Maotik](http://maotik.com/) - Touchdesigner artist
+[Rafael Lorenzo-hemmer](https://lozano-hemmer.com/)
+[Zach Lieberman](http://zach.li/) - open frameworks
+[James Patterson](https://presstube.com/hello/)
+[teamlab](https://www.teamlab.art/)
+[Theo Watson](https://theowatson.com/)
+
