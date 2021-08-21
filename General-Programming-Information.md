@@ -2,6 +2,7 @@
 What is programming?\
 Just a set of instructions, in a language that can be understood by whatever you are programming.\
 Why do you, as an artist, need it?\
+Conception, Production, Output, Production
 
 ## Programming languages
 Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity)\
