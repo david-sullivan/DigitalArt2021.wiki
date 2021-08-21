@@ -51,7 +51,9 @@ collisions
 ## Project:
 Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.\
 ## Resources:
+[Daniel Shiffman](https://shiffman.net/) \
 [Daniel Shiffman's Nature of Code](https://natureofcode.com/)
+[OpenProcessing](https://openprocessing.org/)
 ## Inspiration:
 ### Processing / p5.js
 * [Processing Exhibition](http://processing.org/exhibition/)
@@ -59,15 +61,16 @@ Create an artwork using Processing that changes each time you look at it. This c
 * [p5art.tumblr.com](http://p5art.tumblr.com/)
 
 ### Generative 
+* [Jared Tarbell](http://www.complexification.net/gallery/)
+* [Golan Levin](http://www.flong.com/)
 * Martin Fuchs and Peter Bichsel, [Written Images](http://writtenimages.net/)
 * [Marius Watz](http://mariuswatz.com/category/works/)
-* [Camille Utterback](http://camilleutterback.com/) (ITP alum)
+* [Camille Utterback](http://camilleutterback.com/)
 * [Toxi](http://toxi.co.uk/)
 * [Casey Reas](http://reas.com)
 * [Matthias Dörfelt](http://www.mokafolio.de/) - see [Weird Faces](http://www.mokafolio.de/works/Weird-Faces) and [Regurgitating](http://www.mokafolio.de/works/Regurgitating)
 * [Deep Dream](http://psychic-vr-lab.com/deepdream/)
 * [hamoid/aBe Pazos](http://hamoid.com/)
-* [Deep art](https://deepart.io/)
 * [Reza Ali](http://www.syedrezaali.com/)
 
 ### Visualization
