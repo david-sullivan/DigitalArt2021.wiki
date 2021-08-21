@@ -1,10 +1,10 @@
 ## Processing
-Name of project folder = name of processing file\
+The name of the project folder should always be the same as the name of the processing pde file\
 grammar (white space, indents, case sensitivity, punctuation, containers like parenthesis)\
 order matters! \
-comments\
-writing out to the console\
-the pixel grid\
+////[comment](https://processing.org/reference/comment.html) your code liberally////\
+[print](https://processing.org/reference/print_.html) out variable values to the console\
+the pixel grid starts at left top\
 pixels and vectors\
 data types - ints, floats, string\
 constants\
@@ -51,6 +51,7 @@ collisions
 ## Project:
 Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.\
 ## Resources:
+[Processing Reference](https://processing.org/reference)
 [Daniel Shiffman](https://shiffman.net/) \
 [Daniel Shiffman's Nature of Code](https://natureofcode.com/)
 [OpenProcessing](https://openprocessing.org/)
