@@ -26,7 +26,7 @@ Scripting\
 inputs (keyboard, mouse, etc)
 
 ### Project: Utopia / Dystopia
-Create a 2d or 3d environment in Unity that represents a perfect world or an imperfect world or both. Incorporate some form movement/animation and user interaction.
+Our visions of the future (or the past) are always a reflection of our present moment. Our possibilities are perhaps limited by our scope of vision. Recently there seems to be no end of apocalyptic futures presented in movies. Perhaps this is when we need the most variety of vision. For this project, I want to create a 2d or 3d environment in Unity that represents a perfect world or an imperfect world or both. Incorporate some form movement/animation and user interaction.
 
 ## Resources:
 ## Inspiration:
