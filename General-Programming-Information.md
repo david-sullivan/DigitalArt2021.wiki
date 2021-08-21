@@ -1,15 +1,18 @@
 ## Playful (impractical) Programming - creative coding
 What is programming?\
 Just a set of instructions, in a language that can be understood by whatever you are programming.\
-Why do you, as an artist, need it?\
-Conception, Production, Output, Production
+This has a correlation to conceptual art, such as [Sol Lewitt's wall drawing instructions](https://diaart.org/exhibition/exhibitions-projects/sol-lewitt-exhibition).
+Other examples would be [Alan Kaprow (Happenings)](https://www.thecollector.com/allan-kaprow-art-of-happenings/) or [Yoko Ono (Fluxus)](https://monoskop.org/images/archive/6/64/20190320203953!Ono_Yoko_Grapefruit_A_Book_of_Instructions_and_Drawings_2000.pdf).
+Perhaps, Musical notation could be seen as a form of programming.\
+Why do you, as an artist, need programming?\
+Conception (as a pre-process for painting, for example), Production, Output (3d printing), Presentation (web, app)
 
 ## Programming languages
 Which programming environment should you use?
 Ease of use - Price - Power\
-Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity)\
-High level languages (python, javascript, java, c#)\
-Low level languages (C++)\
+Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity) - can be easier, but pricier.\
+High level, interpreted languages (python, javascript, java, c#) - Usually easier to read, but can be slower.\
+Low level, compiled languages (C++) - More raw power, but you have to control more things, like memory usage.\
 Also, there is shader programming (glsl, hlsl) for creating special programs which work on the computer graphic card.\
 https://www.shadertoy.com/ \
 ## Basic Tips
