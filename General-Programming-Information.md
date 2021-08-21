@@ -1,4 +1,5 @@
 ## Playful (impractical) Programming - creative coding
+I am not a programmer. In this course, I don't hope to make any of you programmers. All i hope is that i can provide some additional tools that will help your art making practice.\
 What is programming?\
 Just a set of instructions, in a language that can be understood by whatever you are programming.\
 This has a correlation to conceptual art, such as [Sol Lewitt's wall drawing instructions](https://diaart.org/exhibition/exhibitions-projects/sol-lewitt-exhibition).
