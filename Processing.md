@@ -11,43 +11,49 @@ constants\
 variables\
 expressions\
 Booleans - True/False\
-conditional statements\
+Conditional statements
 * if statements
 * while
 * loops
-visual elements\
+
+Visual elements
 * shapes (circles, rectangles, lines, etc)
 * images (still and moving)
 * text
+
 Color - RGB, HSB, Alpha (opacity)\
-Inputs\
+Inputs
 * mouse events
 * keyboard events
 * camera
-* Microphone\
+* Microphone
+
 Sound\
-Transformations\
-* translation\
-* rotation\
-* scale\
+Transformations
+* translation
+* rotation
+* scale
+
 push and pop in Matrix Transformations\
-functions\
-* arguments and parameters\
-* return types\
+functions
+* arguments and parameters
+* return types
+
 arrays\
 Animation\
 types\
 tweening\
 time\
-Object oriented Programming\
-* inheritance\
-* polymorphism\
+Object oriented Programming
+* inheritance
+* polymorphism
+
 vectors\
 forces\
 collisions
 
 ## Project:
-Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.\
+Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.
 ## Resources:
 [Processing Reference](https://processing.org/reference)
 [Daniel Shiffman](https://shiffman.net/) \
