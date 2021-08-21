@@ -210,4 +210,4 @@ Create an artwork using Processing that changes each time you look at it. This c
 
 ### Other
 * [Telescope Dome Control](http://astro.neutral.org/arduino/how-to-write-arduino-telescope-goto-mount-controller.shtml) - Arduino Motor Control, Computation of Astral Coordinates
-* [This app knows how you feel — from the look on your face] (https://youtu.be/o3VwYIazybI)
+* [This app knows how you feel — from the look on your face](https://youtu.be/o3VwYIazybI)
