@@ -5,6 +5,8 @@ Why do you, as an artist, need it?\
 Conception, Production, Output, Production
 
 ## Programming languages
+Which programming environment should you use?
+Ease of use - Price - Power\
 Visual Programming (touchdesigner, vvvv, max/msp, unreal blueprints, unity)\
 High level languages (python, javascript, java, c#)\
 Low level languages (C++)\
