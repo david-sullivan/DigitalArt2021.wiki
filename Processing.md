@@ -1,4 +1,5 @@
 ## Processing
+Name of project folder = name of processing file\
 grammar (white space, indents, case sensitivity, punctuation, containers like parenthesis)\
 order matters! \
 comments\
