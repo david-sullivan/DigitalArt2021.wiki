@@ -24,6 +24,7 @@ Low level, compiled languages (C++) - More raw power, but you have to control mo
 Also, there is shader programming (glsl, hlsl) for creating special programs which work on the computer graphic card.\
 https://www.shadertoy.com/ \
 ## Basic Tips
+![Fiddle](https://github.com/golanlevin/lectures/blob/master/lecture_introduction/images/changing-stuff.jpg)
 Comment everything! (You will forget what parts of your code are doing).\
 Invest in your mistakes. Success is built on failure. Sometimes a soul crushing amount of failure. Your mistakes help you to learn and sometimes will result in interesting results you wouldn't have found otherwise.\
 Type out all the code yourself, don't just cut and paste. This enforces the vocab and syntax in your mind. \
