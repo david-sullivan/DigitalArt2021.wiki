@@ -18,6 +18,7 @@
 [Paketa's Intro to Touchdesigner](https://www.youtube.com/watch?v=Z_WfldiO6HI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=1)
 
 # Inspiration
+[[CreativeApplications.net]]
 [Maotik](http://maotik.com/) - Touchdesigner artist\
 [Rafael Lorenzo-hemmer](https://lozano-hemmer.com/)\
 [Zach Lieberman](http://zach.li/) - open frameworks\
