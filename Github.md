@@ -8,7 +8,7 @@ After creating your repository on Github, clone it to a local drive, and work fr
 Commit, and push to Github for any change worth saving.\
 When you work on a project, you can pull the latest files from your repository.
 
-###Exercise:
+### Exercise:
 Sign up for a Github account.
 Create a github repository for class writing
 Fetch the repo to your computer
@@ -16,3 +16,4 @@ Find a processing sketch on [openprocessing](https://openprocessing.org/)
 Write a small bit about the piece, what you like about it and what you want to learn from it. Include a link and the creator's name.
 Add your writing to your repository
 Push the changes to your repo
+Send me an email from your preferred email address. Include a brief introduction (so i know who is emailing me). You can add anything else you like (previous art or coding experiences, your expectations, hopes or fears for the class). Finally include a link to your github account.
