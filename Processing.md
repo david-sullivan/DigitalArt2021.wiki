@@ -53,7 +53,7 @@ forces\
 collisions
 
 ## Project: Drawing Machine drawing. 
-Some people say that anyone can draw/paint. Now is your chance to help them. Pay attention to the elements of design. Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.
+Some people say that anyone can draw/paint. Now is your chance to help them. Pay attention to [the elements of design](http://www.swampmonster.org/blog/?page_id=1585). Create a visual image generating artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.
 ## Resources:
 [Processing Reference](https://processing.org/reference)\
 [Daniel Shiffman](https://shiffman.net/) \
