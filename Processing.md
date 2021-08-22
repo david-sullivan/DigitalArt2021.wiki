@@ -53,7 +53,7 @@ forces\
 collisions
 
 ## Project:
-Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.
+Drawing Machine machine drawing. Pay attention to the elements of design. Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.
 ## Resources:
 [Processing Reference](https://processing.org/reference)
 [Daniel Shiffman](https://shiffman.net/) \
