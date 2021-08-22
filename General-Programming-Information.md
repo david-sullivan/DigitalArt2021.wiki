@@ -1,7 +1,10 @@
 ## Playful (impractical) Programming - creative coding
-I am not a programmer. In this course, I don't hope to make any of you programmers. All i hope is that i can provide some additional tools that will help your art making practice.\
+![god<->dog](https://s3.amazonaws.com/rails-camp-tutorials/blog/programming+memes/states-of-a-programmer.png)\
+I am not a programmer. In this course, I don't hope to make any of you programmers. All I hope is that I can provide some additional tools that will help your art making practice.
+
 What is programming?\
 Just a set of instructions, in a language that can be understood by whatever you are programming.\
+![Sol Lewitt Wall Drawing Instruction](https://2.bp.blogspot.com/-VRx8Qt28Tv4/TnjE614sdII/AAAAAAAABOY/ks8WW--5pVE/s400/Lewitt%2528Dir.Drawing%2529.jpg)
 This has a correlation to conceptual art, such as [Sol Lewitt's wall drawing instructions](https://diaart.org/exhibition/exhibitions-projects/sol-lewitt-exhibition).
 Other examples would be [Alan Kaprow (Happenings)](https://www.thecollector.com/allan-kaprow-art-of-happenings/) or [Yoko Ono (Fluxus)](https://monoskop.org/images/archive/6/64/20190320203953!Ono_Yoko_Grapefruit_A_Book_of_Instructions_and_Drawings_2000.pdf).
 Perhaps, Musical notation could be seen as a form of programming.\
