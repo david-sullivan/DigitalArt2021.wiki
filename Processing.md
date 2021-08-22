@@ -57,7 +57,7 @@ Some people say that anyone can draw/paint. Now is your chance to help them. Cre
 ## Resources:
 [Processing Reference](https://processing.org/reference)\
 [Daniel Shiffman](https://shiffman.net/) \
-[Daniel Shiffman's Nature of Code](https://natureofcode.com/)
+[Daniel Shiffman's Nature of Code](https://natureofcode.com/)\
 [OpenProcessing](https://openprocessing.org/)
 ## Inspiration:
 ### Processing / p5.js
