@@ -52,10 +52,10 @@ vectors\
 forces\
 collisions
 
-## Project:
-Drawing Machine machine drawing. Pay attention to the elements of design. Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.
+## Project: Drawing Machine drawing. 
+Some people say that anyone can draw/paint. Now is your chance to help them. Pay attention to the elements of design. Create an artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction.
 ## Resources:
-[Processing Reference](https://processing.org/reference)
+[Processing Reference](https://processing.org/reference)\
 [Daniel Shiffman](https://shiffman.net/) \
 [Daniel Shiffman's Nature of Code](https://natureofcode.com/)
 [OpenProcessing](https://openprocessing.org/)
