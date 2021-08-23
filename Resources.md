@@ -24,7 +24,8 @@
 [Zach Lieberman](http://zach.li/) - open frameworks\
 [James Patterson](https://presstube.com/hello/) - Javascript\
 [teamlab](https://www.teamlab.art/) - Unity, Touchdesigner, OF\
-[Theo Watson](https://theowatson.com/) - open frameworks
+[Theo Watson](https://theowatson.com/) - open frameworks\
+[Marina Zurkow](http://www.o-matic.com/)
 ### Generative 
 * [Jared Tarbell](http://www.complexification.net/gallery/)
 * [Golan Levin](http://www.flong.com/)
