@@ -42,4 +42,4 @@ https://en.wikipedia.org/wiki/List_of_video_games_considered_artistic \
 [Eddo stern](https://eddostern.com/)\
 [Jacolby Satterwhite](https://jacolby.com/home.html)\
 [ian cheng](http://iancheng.com/)\
-http://www.johngerrard.net/
+[john gerrard](http://www.johngerrard.net/)
