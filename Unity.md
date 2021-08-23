@@ -32,14 +32,14 @@ Our visions of the future (or the past) are always a reflection of our present m
 ## Inspiration:
 [utopiaanddystopia.com](http://www.utopiaanddystopia.com/)\
 [Rene Magritte](https://www.clevelandart.org/art/1992.275)\
-Cory archangel\
+[Cory archangel](https://coryarcangel.com/)\
 [david o’rielly](https://www.davidoreilly.com/)\
 [Tale of tales](http://www.tale-of-tales.com/videogames.php)\
 https://thatgamecompany.com/# \
 https://en.wikipedia.org/wiki/Samorost \
 https://en.wikipedia.org/wiki/List_of_video_games_considered_artistic \
-Brody condon
-Eddo stern
+[Brody condon](https://brodycondon.com/)\
+[Eddo stern](https://eddostern.com/)\
 [Jacolby Satterwhite](https://jacolby.com/home.html)\
 [ian cheng](http://iancheng.com/)\
 http://www.johngerrard.net/
