@@ -44,4 +44,7 @@ You can add python scripts to help control what happens with the nodes.\
 There are a number of ways to get information into your programs and to get them out. It is also important to allow different applications to communicate between each other so that you can use each for what it does best.\
 Syphon and Spout allow windows and mac software to send image data between programs.\
 OSC stands for open sound control, allows for sending data between programs.\
-API is short for application programming interface and allows computers and programs to communicate between each other.
+API is short for application programming interface and allows computers and programs to communicate between each other.\
+
+"When you use someone else's software, you are living in their dream."\
+— John Maeda
