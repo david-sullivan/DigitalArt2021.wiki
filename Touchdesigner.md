@@ -46,8 +46,10 @@ Create an interactive installation that responds to real-time data.\
 - [Python in TD](http://www.derivative.ca/wiki088/index.php?title=Introduction_to_Python_Tutorial#Importing_Modules)
 - [Touchdesigner Example Components](http://www.derivative.ca/Forum/viewforum.php?f=22)
 ## Inspiration:
-- [Creative Applications Network](http://www.creativeapplications.net/)
-
+- [Creative Applications Network](http://www.creativeapplications.net/)\
+- [miguel chevalier](https://www.miguel-chevalier.com/)\
+- [teamlab](https://borderless.teamlab.art/)\
+- [Vincent houze](https://vincenthouze.com/)\
 - [Dezeen](https://www.dezeen.com/)
 #### Studios
 
