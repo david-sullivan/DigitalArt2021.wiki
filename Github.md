@@ -13,7 +13,7 @@ Sign up for a Github account.\
 Create a GitHub repository for class writing.\
 Fetch the repo to your computer.\
 Find a processing sketch on [openprocessing](https://openprocessing.org/)\
-Write a small bit about the piece, what you like about it and what you want to learn from it. Include a link and the creator's name. You can use my file on the class repo as a template, if you like.\
+Write a small bit about the piece, what you like about it and what you want to learn from it. Include a link and the creator's name. You can use [my file on the class repo](https://github.com/david-sullivan/LoyolaDigitalArt2021/blob/experimental/ExampleWriting.md) as a template, if you like.\
 Add or save your short writing to your repository directory on your computer.\
 Push the changes to your repo online.\
 Send me an email from your preferred email address. Include a brief introduction (so i know who is emailing me). You can add anything else you like (previous art or coding experiences, your expectations, hopes or fears for the class). Finally include a link to your GitHub account.
