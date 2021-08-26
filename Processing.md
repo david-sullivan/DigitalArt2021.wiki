@@ -5,6 +5,8 @@ order matters! \
 ////[comment](https://processing.org/reference/comment.html) your code liberally////\
 [print](https://processing.org/reference/print_.html) out variable values to the console\
 the pixel grid starts at left top\
+
+###Things i will talk about:
 pixels and vectors\
 data types - ints, floats, strings, bools\
 constants\
@@ -54,6 +56,7 @@ collisions
 
 ## Project: Drawing Machine drawing. 
 Some people say that anyone can draw/paint. Now is your chance to help them. Create a visual image generating artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction that changes at intervals or continuously. Pay attention to [the elements of design](http://www.swampmonster.org/blog/?page_id=1585).
+https://bombmagazine.org/articles/digital-interface-addie-wagenknechts-alone-together/
 ## Resources:
 [Processing Reference](https://processing.org/reference)\
 [Daniel Shiffman](https://shiffman.net/) \
