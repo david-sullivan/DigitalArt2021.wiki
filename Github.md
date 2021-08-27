@@ -18,7 +18,7 @@ Add or save your short writing to your repository directory on your computer.\
 Push the changes to your repo online.\
 Send me an email from your preferred email address. Include a brief introduction (so i know who is emailing me). You can add anything else you like (previous art or coding experiences, your expectations, hopes or fears for the class). Finally include a link to your GitHub account.
 
-## Github Accounts to Follow:
+### Github Accounts to Follow:
 [Amy](https://github.com/amesblvd13)\
 [Aubrey](https://github.com/aubmeier18/)\
 [Grace](https://github.com/Bromalley99/)\
