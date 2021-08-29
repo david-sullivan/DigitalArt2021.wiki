@@ -6,7 +6,7 @@ order matters! \
 [print](https://processing.org/reference/print_.html) out variable values to the console\
 the pixel grid starts at left top\
 
-###Things i will talk about:
+### Things i will talk about:
 pixels and vectors\
 data types - ints, floats, strings, bools\
 constants\
