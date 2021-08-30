@@ -9,7 +9,6 @@ the pixel grid starts at left top\
 ### Things i will talk about:
 pixels and vectors\
 data types - ints, floats, strings, bools\
-constants\
 variables\
 expressions\
 Booleans - True/False\
