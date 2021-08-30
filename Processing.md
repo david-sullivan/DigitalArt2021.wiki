@@ -1,10 +1,19 @@
 ## Processing
+///// NOTE ////////\
+I should mention that processing, has given rise to other creative coding environments, like [p5js](https://p5js.org/). p5.js is a javascript library for the web that emulates the approach of processing, but not necessarily all the functionality of Processing. Some code examples on the web will be for p5.js. with a little thought , you should be translate one to the other easily.
+Which should you use:\
+If you want to do creative coding projects made for the web as their native platform, to be seen in a webpage, use p5.js\
+If you want to do creative coding projects that use images, videos, cameras, sensors etc or that rely on software / hardware existing on a local machine, use Processing.\
+There is another [Processing derivative for creating Android apps](https://android.processing.org/) if that is your thing.\
+////////////////////////\
+
+### General Notes on Processing
 The name of the project folder should always be the same as the name of the processing pde file\
 grammar (white space, indents, case sensitivity, punctuation, containers like parenthesis)\
 order matters! \
 ////[comment](https://processing.org/reference/comment.html) your code liberally////\
 [print](https://processing.org/reference/print_.html) out variable values to the console\
-the pixel grid starts at left top\
+the pixel grid starts at top left and increases down to the bottom right\
 
 ### Things i will talk about:
 pixels and vectors\
