@@ -1,6 +1,6 @@
 ## Processing
 ///// NOTE ////////\
-I should mention that processing, has given rise to other creative coding environments, like [p5js](https://p5js.org/). p5.js is a javascript library for the web that emulates the approach of processing, but not necessarily all the functionality of Processing. Some code examples on the web will be for p5.js. with a little thought , you should be translate one to the other easily.
+I should mention that processing, has given rise to other creative coding environments, like [p5js](https://p5js.org/). p5.js is a javascript library for the web that emulates the approach of processing, but not necessarily all the functionality of Processing. Some code examples on the web will be for p5.js. With a little thought , you should be translate one to the other easily.\
 Which should you use:\
 If you want to do creative coding projects made for the web as their native platform, to be seen in a webpage, use p5.js\
 If you want to do creative coding projects that use images, videos, cameras, sensors etc or that rely on software / hardware existing on a local machine, use Processing.\
@@ -17,6 +17,11 @@ the pixel grid starts at top left and increases down to the bottom right\
 
 ### Things i will talk about:
 pixels and vectors\
+Visual elements
+* shapes (circles, rectangles, lines, etc)
+* images (still and moving)
+* text
+Color - RGB, HSB, Alpha (opacity)\
 data types - ints, floats, strings, bools\
 variables\
 expressions\
@@ -26,12 +31,6 @@ Conditional statements
 * while
 * loops
 
-Visual elements
-* shapes (circles, rectangles, lines, etc)
-* images (still and moving)
-* text
-
-Color - RGB, HSB, Alpha (opacity)\
 Inputs
 * mouse events
 * keyboard events
@@ -58,7 +57,7 @@ Object oriented Programming
 * inheritance
 * polymorphism
 
-vectors\
+vectors - magnitude and direction\
 forces\
 collisions
 
