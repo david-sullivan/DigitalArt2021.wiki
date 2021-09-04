@@ -21,6 +21,7 @@ Visual elements
 * shapes (circles, rectangles, lines, etc)
 * images (still and moving)
 * text
+
 Color - RGB, HSB, Alpha (opacity)\
 data types - ints, floats, strings, bools\
 variables\
