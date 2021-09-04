@@ -1,6 +1,8 @@
 Unity is one of the most popular game engines available and has been used to make several AAA games and high-quality indie games. it emphasizes a drag and drop functionality and is very beginner friendly. Unity works on OSX & Windows, and can output to a wide variety of platforms.
 ### Working in Unity
-Make sure you don't make changes in play mode!
+Make sure you don't make changes in play mode!\
+Use the file management tools inside Unity to add, move and delete files (assets) in your project.\
+Use the help as a reference, and the forums for questions. There are also many tutorials and assets available.
 
 ### Working with Unity and C#
 Unity supports 2 languages, C# and UnityScript. UnityScript is being phased out, so use C#.
