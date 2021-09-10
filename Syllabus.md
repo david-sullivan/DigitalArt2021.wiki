@@ -25,7 +25,7 @@ This course will serve as an introduction to the use of computers in fine arts p
 ## Projects:
 (Check assignment web page for details)\
 
-### [No. 1: Sketching in Processing](Processing), Due Sept 8
+### [No. 1: Sketching in Processing](Processing), **NOW DUE OCT 4**
 In this project, you will program a generative or interactive application.\
 **Application**: Processing\
 **Goals**: Understanding of programming basics and terminology.
