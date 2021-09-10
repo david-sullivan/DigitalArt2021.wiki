@@ -32,6 +32,8 @@ inputs (keyboard, mouse, etc)
 Our visions of the future (or the past) are always a reflection of our present moment. Our possibilities are perhaps limited by our scope of vision. Recently there seems to be no end of apocalyptic futures presented in movies. Perhaps this is when we need the most variety of vision. For this project, I want you to create a 2d or 3d environment in Unity that represents a perfect world or an imperfect world or both. Incorporate some form of movement/animation and user interaction.
 
 ## Resources:
+[learn.unity.com](https://learn.unity.com/)\
+[Mix and Jam](https://www.youtube.com/channel/UCLyVUwlB_Hahir_VsKkGPIA)\
 ## Inspiration:
 [utopiaanddystopia.com](http://www.utopiaanddystopia.com/)\
 [Rene Magritte](https://www.clevelandart.org/art/1992.275)\
