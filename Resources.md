@@ -26,6 +26,7 @@
 [teamlab](https://www.teamlab.art/) - Unity, Touchdesigner, OF\
 [Theo Watson](https://theowatson.com/) - open frameworks\
 [Marina Zurkow](http://www.o-matic.com/)
+[refik anadol](https://refikanadol.com/) - vvvv, processing\
 ### Generative 
 * [Jared Tarbell](http://www.complexification.net/gallery/)
 * [Golan Levin](http://www.flong.com/)
