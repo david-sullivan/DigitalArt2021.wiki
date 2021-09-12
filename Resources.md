@@ -1,5 +1,9 @@
 # General Links
 [Massive list of Creative Coding links](https://github.com/terkelg/awesome-creative-coding/) \
+[Gimp 2d image editor](https://www.gimp.org/)\
+[Krita, 2d paint app](https://krita.org/en/)\
+[Inkscape, vector image editor](https://inkscape.org/)\
+[Blender 3d modeling and animation app](https://www.blender.org/)|
 [360 HSRI](https://hdrihaven.com/hdris/) \
 [Textures](https://3dtextures.me/) \
 [Reference Images](https://www.3d.sk/site/index/) \
