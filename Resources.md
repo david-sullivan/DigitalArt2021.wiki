@@ -4,7 +4,7 @@
 [Krita, 2d paint app](https://krita.org/en/)\
 [Inkscape, vector image editor](https://inkscape.org/)\
 [Blender 3d modeling and animation app](https://www.blender.org/)\
-[360 HSRI](https://hdrihaven.com/hdris/) \
+[360 HDRI](https://hdrihaven.com/hdris/) \
 [Textures](https://3dtextures.me/) \
 [Reference Images](https://www.3d.sk/site/index/) \
 [3d assets](https://devassets.com/)
