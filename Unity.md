@@ -34,6 +34,7 @@ Our visions of the future (or the past) are always a reflection of our present m
 ## Resources:
 [learn.unity.com](https://learn.unity.com/)\
 [Mix and Jam](https://www.youtube.com/channel/UCLyVUwlB_Hahir_VsKkGPIA)\
+[Code Monkey](https://www.youtube.com/c/CodeMonkeyUnity/featured)
 ## Inspiration:
 [utopiaanddystopia.com](http://www.utopiaanddystopia.com/)\
 [Rene Magritte](https://www.clevelandart.org/art/1992.275)\
