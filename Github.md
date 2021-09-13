@@ -23,6 +23,9 @@ Send me an email from your preferred email address. Include a brief introduction
 [Aubrey](https://github.com/aubmeier18/)\
 [ Emma](https://github.com/skyurchin/)\
 [Grace](https://github.com/Bromalley99/)\
+[Kayla](https://github.com/kaylakjohnson)\
+[Maggie](https://github.com/lemonliite)\
 [Mia](https://github.com/mia-taylor9)\
 [Myranda](https://github.com/mscook126/)\
+[Ricky](https://github.com/rickey3000)\
 
