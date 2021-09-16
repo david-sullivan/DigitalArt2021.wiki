@@ -1,6 +1,7 @@
 Unity is one of the most popular game engines available and has been used to make several AAA games and high-quality indie games. it emphasizes a drag and drop functionality and is very beginner friendly. Unity works on OSX & Windows, and can output to a wide variety of platforms.
 ### Working in Unity
 Make sure you don't make changes in play mode!\
+It might be helpful to change the tint of the UI when in play mode (under preferences).\
 Use the file management tools inside Unity to add, move and delete files (assets) in your project.\
 Use the help as a reference, and the forums for questions. There are also many tutorials and [assets](https://assetstore.unity.com/top-assets/top-free) available.\
 Of course, you should start a github repo for your unity projects. You can use [github for unity](https://unity.github.com/) to make it easier.
