@@ -45,7 +45,7 @@ Our visions of the future (or the past) are always a reflection of our present m
 [Rene Magritte](https://www.clevelandart.org/art/1992.275)\
 [Cory archangel](https://coryarcangel.com/)\
 [david o’rielly](https://www.davidoreilly.com/)\
-[Tale of tales](http://www.tale-of-tales.com/videogames.php)\
+[Tale of tales](http://tale-of-tales.com/index.php)\
 https://thatgamecompany.com/# \
 [Samorost](https://amanita-design.net/) \
 https://en.wikipedia.org/wiki/List_of_video_games_considered_artistic \
