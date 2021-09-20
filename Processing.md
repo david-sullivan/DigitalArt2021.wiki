@@ -65,6 +65,10 @@ collisions
 ## Project: Drawing Machine drawing. 
 Some people say that anyone can draw/paint. Now is your chance to help them. Create a visual image generating artwork using Processing that changes each time you look at it. This can be done through some algorithm or through interaction that changes at intervals or continuously. Pay attention to [the elements of design](http://www.swampmonster.org/blog/?page_id=1585).
 https://bombmagazine.org/articles/digital-interface-addie-wagenknechts-alone-together/
+
+##Extra Project:
+Go through two or more Processing tutorials or sketches that cover topics you are interested in. Create a Processing project that combines the two (or more) techniques in an interesting way. Create a comment at the beginning of your pde that cite with links the sources you used for your mashup, and a script of what you are trying to do in your project.
+
 ## Resources:
 [Processing Reference](https://processing.org/reference)\
 [Daniel Shiffman](https://shiffman.net/) \
