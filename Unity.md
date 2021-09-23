@@ -39,7 +39,9 @@ Our visions of the future (or the past) are always a reflection of our present m
 [Peer Play](https://www.youtube.com/channel/UCBkub2TsbCFIfdhuxRr2Lrw) - especially the audio visualizers\
 [https://github.com/keijiro](https://github.com/keijiro) - many useful things for unity, like osc, realsense cameras, ndi, etc\
 [Unity Creative Coding](https://channel9.msdn.com/Series/UnityCreativeCoding)\
-[Cat Like Coding](https://catlikecoding.com/unity/tutorials/)
+[Cat Like Coding](https://catlikecoding.com/unity/tutorials/)\
+[Brackeys](https://www.youtube.com/user/Brackeys)\
+[Jabrils](https://www.youtube.com/channel/UCQALLeQPoZdZC4JNUboVEUg)
 ## Inspiration:
 ### Utopia / Dystopia
 [utopiaanddystopia.com](http://www.utopiaanddystopia.com/)\
