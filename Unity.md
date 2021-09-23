@@ -41,8 +41,11 @@ Our visions of the future (or the past) are always a reflection of our present m
 [Unity Creative Coding](https://channel9.msdn.com/Series/UnityCreativeCoding)\
 [Cat Like Coding](https://catlikecoding.com/unity/tutorials/)
 ## Inspiration:
+### Utopia / Dystopia
 [utopiaanddystopia.com](http://www.utopiaanddystopia.com/)\
 [Rene Magritte](https://www.clevelandart.org/art/1992.275)\
+
+### Artists using games
 [Cory archangel](https://coryarcangel.com/)\
 [david o’rielly](https://www.davidoreilly.com/)\
 [Tale of tales](http://tale-of-tales.com/index.php)\
