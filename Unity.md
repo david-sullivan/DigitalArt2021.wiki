@@ -1,10 +1,18 @@
 Unity is one of the most popular game engines available and has been used to make several AAA games and high-quality indie games. it emphasizes a drag and drop functionality and is very beginner friendly. Unity works on OSX & Windows, and can output to a wide variety of platforms.
 ### Working in Unity
+Command or control + p toggles play mode on and off\
 Make sure you don't make changes in play mode!\
-It might be helpful to change the tint of the UI when in play mode (under preferences).\
+It might be helpful to change the tint of the UI when in play mode (under edit -> preferences -> Colors ->Play Mode).\
 Use the file management tools inside Unity to add, move and delete files (assets) in your project.\
 Use the help as a reference, and the forums for questions. There are also many tutorials and [assets](https://assetstore.unity.com/top-assets/top-free) available.\
-Of course, you should start a github repo for your unity projects. You can use [github for unity](https://unity.github.com/) to make it easier.
+Of course, you should start a github repo for your unity projects. You can use [github for unity](https://unity.github.com/) to make it easier.\
+1. Create your unity project.\
+2. Open GitHub Desktop, and add a new repository (under the dropdown on the top left).\
+3. Make sure the repository name is the same as your unity project AND and the path is to the enclosing (parent) folder of your unity project, not inside your unity project folder.\
+4. Make sure to include the .gitignore for unity.
+5. When you are done the readme.md file should be in the same folder as the assets folder (not in the assets folder, but along side the assets folder.\
+6. Push the changes to GitHub.com which will ask you to create the repo on GitHub.com.\
+You are done!\
 
 ### Working with Unity and C#
 Unity supports 2 languages, C# and UnityScript. UnityScript is being phased out, so use C#.
