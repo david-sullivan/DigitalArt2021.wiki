@@ -24,9 +24,10 @@ Use an IDE to create your code (Sublime Text, Microsoft Visual Code or Visual St
 * lights
 * models
 * Empty GameObject
+* Prefabs
 ### Components
 Components are scripts that are added to Game Objects.\
-prefabs\
+\
 textures and materials\
 physics - rigidbodies\
 collisions\
