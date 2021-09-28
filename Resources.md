@@ -7,7 +7,7 @@
 [360 HDRI](https://hdrihaven.com/hdris/) \
 [Textures](https://3dtextures.me/) \
 [Reference Images](https://www.3d.sk/site/index/) \
-[3d assets](https://devassets.com/)
+[3d assets](https://devassets.com/)\
 [Free sound fx](https://www.freesoundeffects.com/)\
 [Free sound](https://freesound.org/)
 
