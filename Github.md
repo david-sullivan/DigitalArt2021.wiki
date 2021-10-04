@@ -29,4 +29,5 @@ Send me an email from your preferred email address. Include a brief introduction
 [Mia](https://github.com/mia-taylor9)\
 [Myranda](https://github.com/mscook126/)\
 [Ricky](https://github.com/rickey3000)\
+[Tiersha Faith](https://github.com/tiershafaith)
 
