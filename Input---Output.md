@@ -9,7 +9,7 @@ phones using [zig sim](https://1-10.github.io/zigsim/) or ndi
 ### Communication
 osc\
 midi\
-spout(windows) & syphon(osx)\
+[spout(windows)](https://spout.zeal.co/) & [syphon(osx)](http://syphon.v002.info/)\
 [ndi](https://ndi.tv/)\
 tcp\
 api\
