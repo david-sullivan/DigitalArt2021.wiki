@@ -5,11 +5,12 @@ Depth Cameras\
 LIDAR\
 Microphones\
 Proximity Sensors\
+phones using [zig sim](https://1-10.github.io/zigsim/) or ndi
 ### Communication
 osc\
 midi\
 spout(windows) & syphon(osx)\
-ndi\
+[ndi](https://ndi.tv/)\
 tcp\
 api\
 ### Output
