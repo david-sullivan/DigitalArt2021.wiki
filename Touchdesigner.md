@@ -1,17 +1,17 @@
 Touchdesigner is a visual programming software that allows you to connect nodes together with wires to create programs. It is especially adept at converting from one type of data to another (music to graphics, numbers to sound, etc).\
 
 ## Installing Touchdesigner
-Go to [https://derivative.ca/download](https://derivative.ca/download)
-Click on the version for the OS you are using.
-Go to your browsers download folder and double click the Touchdesigner file
-On the Mac, drag the Touchdesigner icon into the applications folder icon, then close the window. you can eject the Touchdesigner disk image and trash it.
-On Windows, open the Touchdesigner download and run the installer. When it is done installing you can delete the installer.
-On either platform, after installing, run the program. accept and ok any popups
-At the license window, click register new user (at the bottom).
-Create a new account with whatever username, email, and password you want to use.
-Check your email for a verification link. Click on the link.
-Once you are verified, you can open Touchdesigner and sign in with your user name and password that you setup on the Touchdesigner site.
-You are done!!!! Start creating crazy things.
+Go to [https://derivative.ca/download](https://derivative.ca/download)\
+Click on the version for the OS you are using.\
+Go to your browsers download folder and double click the Touchdesigner file.\
+On the Mac, drag the Touchdesigner icon into the applications folder icon, then close the window. you can eject the Touchdesigner disk image and trash it.\
+On Windows, open the Touchdesigner download and run the installer. When it is done installing you can delete the installer.\
+On either platform, after installing, run the program. accept and ok any popups.\
+At the license window, click register new user (at the bottom).\
+Create a new account with whatever username, email, and password you want to use.\
+Check your email for a verification link. Click on the link.\
+Once you are verified, you can open Touchdesigner and sign in with your user name and password that you setup on the Touchdesigner site.\
+You are done!!!! Start creating crazy things.\
 
 ## Touchdesigner and python
 Python is a very common high level programming language that empasizes code readability.\
