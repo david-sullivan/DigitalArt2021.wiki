@@ -35,7 +35,9 @@ Touch is good for quick one-off installations. Because of its cost and lack of a
 Create an interactive installation that responds to real-time data.\
 We can discuss possible subject matter in class. Since there is an interest in projection mapping, I think it would be fun to create some projection surfaces, either with cardboard (like geometric sculptures), tape on the wall, or drawings/paintings. Some of you may have used projectors to paint from. This would be the inverse of that process. We may be able to have 3 or 4 projectors, so students could work together to create the pieces.\
 [An interesting video about tape projection](https://www.youtube.com/watch?v=PZPMQ0tml8U)\
-[Artists using projections on their paintings](https://www.artspace.com/magazine/interviews_features/on_trend/5-artists-who-fuse-painting-and-projection-53154)
+[Artists using projections on their paintings](https://www.artspace.com/magazine/interviews_features/on_trend/5-artists-who-fuse-painting-and-projection-53154)\
+[Courtney Egan's projections on different surfaces](http://www.courtneyegan.net/project-type/video-sculpture-installation/)\
+[Dave Greber](https://www.thesculpted.com/installation-2)
 ## Resources:
 #### TouchDesigner Documentation
 
