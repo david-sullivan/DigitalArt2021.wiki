@@ -71,6 +71,7 @@ We can discuss possible subject matter in class. Since there is an interest in p
 - [teamlab](https://borderless.teamlab.art/)\
 - [Vincent houze](https://vincenthouze.com/)\
 - [Dezeen](https://www.dezeen.com/)
+- [Bill Viola](https://www.billviola.com)
 #### Studios
 
 - [onformative](https://onformative.com/work)
