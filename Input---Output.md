@@ -1,9 +1,9 @@
 ## Sensors, communication, and output
 ### Sensors
-RGB Cameras\
-Depth Cameras\
-LIDAR\
-Microphones\
+RGB Cameras - like the ones in your laptop\
+Depth Cameras - like the Kinect or Intel's RealSense\
+LIDAR - laser depth detection!\
+Microphones - again like in your laptop\
 Proximity Sensors\
 phones using [zig sim](https://1-10.github.io/zigsim/) or ndi
 ### Communication
