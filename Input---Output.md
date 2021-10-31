@@ -11,7 +11,7 @@ osc - [https://thomasfredericks.github.io/UnityOSC/](https://thomasfredericks.gi
 midi\
 [spout(windows)](https://spout.zeal.co/) & [syphon(osx)](http://syphon.v002.info/)\
 [ndi](https://ndi.tv/)\
-tcp\
+udp & tcp\
 api\
 ### Output
 Monitors\
