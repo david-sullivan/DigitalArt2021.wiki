@@ -7,7 +7,7 @@ Microphones\
 Proximity Sensors\
 phones using [zig sim](https://1-10.github.io/zigsim/) or ndi
 ### Communication
-osc\
+osc - [https://thomasfredericks.github.io/UnityOSC/](https://thomasfredericks.github.io/UnityOSC/)\
 midi\
 [spout(windows)](https://spout.zeal.co/) & [syphon(osx)](http://syphon.v002.info/)\
 [ndi](https://ndi.tv/)\
@@ -27,6 +27,7 @@ Create a short proposal that describes the basic functionality of the final prog
 Think about how you want to present your final piece and what will be needed .
 
 ## Resources:
+For different ways to interact with Unity, [Keijero](https://github.com/keijiro) has many of the answers (OSC, Spout/Syphon, Depth cameras, etc)/
 #### Buying Electronics, Hardware and Components
 
 - [Adafruit](https://www.adafruit.com)
