@@ -28,6 +28,22 @@ Think about how you want to present your final piece and what will be needed .
 
 ## Resources:
 For different ways to interact with Unity, [Keijero](https://github.com/keijiro) has many of the answers (OSC, Spout/Syphon, Depth cameras, etc)/
+[Markus shows how to connect Touchdesigner to Twitter's api.](https://www.youtube.com/watch?v=EdwVYhUMN78&ab_channel=MarkusHeckmann)\
+
+#### Data and API’s
+
+- Temboo - [https://temboo.com](https://temboo.com)
+
+- Twitter - [https://dev.twitter.com](https://dev.twitter.com)
+
+- Data.gov - [http://www.data.gov](http://www.data.gov)
+
+- DataHub - [http://datahub.io](http://datahub.io)
+
+- Zapier - [https://zapier.com/how-it-works/](https://zapier.com/how-it-works/)
+
+- If This Then That - [https://ifttt.com](https://ifttt.com)
+
 #### Buying Electronics, Hardware and Components
 
 - [Adafruit](https://www.adafruit.com)
@@ -52,17 +68,4 @@ For different ways to interact with Unity, [Keijero](https://github.com/keijiro)
 
 - [Arduino Programming Cheat Sheet](https://cdn.sparkfun.com/assets/f/4/9/2/2/Arduino_Cheat_Sheet-11-12-13.pdf)
 
-#### Data and API’s
-
-- Temboo - [https://temboo.com](https://temboo.com)
-
-- Twitter - [https://dev.twitter.com](https://dev.twitter.com)
-
-- Data.gov - [http://www.data.gov](http://www.data.gov)
-
-- DataHub - [http://datahub.io](http://datahub.io)
-
-- Zapier - [https://zapier.com/how-it-works/](https://zapier.com/how-it-works/)
-
-- If This Then That - [https://ifttt.com](https://ifttt.com)
 ## Inspiration:
