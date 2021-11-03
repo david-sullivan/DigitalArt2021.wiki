@@ -10,6 +10,8 @@ phones using [zig sim](https://1-10.github.io/zigsim/) or ndi
 osc - [https://thomasfredericks.github.io/UnityOSC/](https://thomasfredericks.github.io/UnityOSC/)\
 midi\
 [spout(windows)](https://spout.zeal.co/) & [syphon(osx)](http://syphon.v002.info/)\
+[Spout for Unity](https://github.com/keijiro/KlakSpout)\
+[Syphon for Unity](https://github.com/keijiro/KlakSyphon)\
 [ndi](https://ndi.tv/)\
 udp & tcp\
 api\
