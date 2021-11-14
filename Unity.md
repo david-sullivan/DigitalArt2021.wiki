@@ -51,7 +51,8 @@ Our visions of the future (or the past) are always a reflection of our present m
 [Cat Like Coding](https://catlikecoding.com/unity/tutorials/)\
 [Brackeys](https://www.youtube.com/user/Brackeys)\
 [Jabrils](https://www.youtube.com/channel/UCQALLeQPoZdZC4JNUboVEUg)\
-[gamedevbeginner.com](https://gamedevbeginner.com/)
+[gamedevbeginner.com](https://gamedevbeginner.com/)\
+[UNity Audio Visualizer](https://github.com/voxell-tech/UnityAudioVisualizer)
 ## Inspiration:
 ### Utopia / Dystopia
 [utopiaanddystopia.com](http://www.utopiaanddystopia.com/)\
