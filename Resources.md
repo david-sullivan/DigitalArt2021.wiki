@@ -11,7 +11,7 @@
 [3d assets](https://devassets.com/)\
 [Free sound fx](https://www.freesoundeffects.com/)\
 [Free sound](https://freesound.org/)\
-[Meshroom](https://alicevision.org/#meshroom) - free opensource photogrammetry (3d models from photos)
+[Meshroom](https://alicevision.org/#meshroom) - free opensource photogrammetry (3d models from photos)\
 [3d assets](https://rendercrate.com/)
 
 # Processing Links
