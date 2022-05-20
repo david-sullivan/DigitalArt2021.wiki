@@ -53,6 +53,9 @@ We can discuss possible subject matter in class. Since there is an interest in p
 - [Yale Workshop Intro](https://matthewragan.com/touchdesigner-workshop-yale-2017/)
 - [AME 3940](https://matthewragan.com/teaching-resources/touchdesigner/ame-394-compositional-and-computational-principles-for-media-arts/)
 - [alltd.org](http://alltd.org/)
+- [Blake's videos](https://www.youtube.com/channel/UCPUTrURA8b_DQ__Z-oCxtfg/videos)
+- [Exsstas](https://www.youtube.com/c/exsstas/search)
+- [Bileam](https://www.youtube.com/c/bileamtschepe/videos)
 
 #### TouchDesigner Example Repos
 
